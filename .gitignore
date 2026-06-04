@@ -1,0 +1,9 @@
+data/
+results/
+*.csv
+*.png
+*.pth
+__pycache__/
+runs/
+runs_5/
+runs_5fold/
